@@ -1,0 +1,1 @@
+Pro League Soccer – Play Premier League, Champions League & Carabao Cup in this penalty‑shootout game. Control the goalkeeper with your mouse, aim & power your shots. Real tournament tables, responsive design, pure HTML/CSS/React. No backend needed
