@@ -33,6 +33,8 @@
     const value = button.dataset.value;
     if (group === "age") {
       state.age = value;
+      const ageHint = document.getElementById("age-hint");
+      ageHint.textContent = value === "Under 13" ? "For younger learners, a parent or guardian should help with account setup. We do not ask for an exact birthday." : "Your age group helps us recommend suitable content. We do not need your date of birth.";
       document.querySelectorAll('[data-group="age"]').forEach(el => {
         const selected = el === button;
         el.classList.toggle("selected", selected);
