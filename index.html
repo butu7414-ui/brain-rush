@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7fb">
+  <meta name="description" content="BrainRush helps curious people learn, practise and prepare for exams their way.">
+  <title>BrainRush — Learn your way</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="BrainRush home"><span class="brand-mark">b</span><span>brainrush<span class="brand-dot">.</span></span></a>
+      <div class="topbar-note"><span class="status-dot"></span> A brighter way to learn</div>
+    </header>
+
+    <main class="main-layout">
+      <section class="intro-panel" aria-labelledby="intro-title">
+        <div class="eyebrow"><span class="sparkle">✳</span> YOUR SPACE TO GROW</div>
+        <h1 id="intro-title">Curiosity looks<br><span>good on you.</span></h1>
+        <p class="intro-copy">Explore ideas, practise what you know and discover what you're capable of. Let's shape a learning experience that feels like yours.</p>
+        <div class="feature-stack">
+          <div class="feature-item"><span class="feature-icon purple">✦</span><span><strong>Made around you</strong><small>Your goals, level and interests come first.</small></span></div>
+          <div class="feature-item"><span class="feature-icon orange">◎</span><span><strong>Small steps. Real progress.</strong><small>Build confidence one question at a time.</small></span></div>
+          <div class="feature-item"><span class="feature-icon green">↗</span><span><strong>Learning without borders</strong><small>Choose your country, language and curriculum.</small></span></div>
+        </div>
+        <div class="decor-note"><span class="decor-star">✳</span><span>Stay curious.<br><strong>Go further.</strong></span></div>
+      </section>
+
+      <section class="setup-card" aria-labelledby="step-title">
+        <div class="card-topline">
+          <span class="step-count" id="step-count">01 <span>/ 04</span></span>
+          <span class="save-note"><span class="save-icon">✓</span> Takes about a minute</span>
+        </div>
+        <div class="progress-track" aria-label="Setup progress"><div class="progress-fill" id="progress-fill"></div></div>
+
+        <form id="onboarding-form" novalidate>
+          <section class="step-panel active" data-step="0">
+            <div class="step-kicker">FIRST, A LITTLE ABOUT YOU</div>
+            <h2 id="step-title">What age group are you in?</h2>
+            <p class="step-description">We'll use this to make learning comfortable and age-appropriate. No exact birthday needed.</p>
+            <div class="choice-grid age-grid">
+              <button class="choice-card" type="button" data-group="age" data-value="Under 13"><span class="choice-emoji">🌱</span><span class="choice-label">Under 13</span><span class="choice-sub">Young learner</span></button>
+              <button class="choice-card" type="button" data-group="age" data-value="13–17"><span class="choice-emoji">⚡</span><span class="choice-label">13–17</span><span class="choice-sub">Teen learner</span></button>
+              <button class="choice-card" type="button" data-group="age" data-value="18–24"><span class="choice-emoji">🚀</span><span class="choice-label">18–24</span><span class="choice-sub">Young adult</span></button>
+              <button class="choice-card" type="button" data-group="age" data-value="25–34"><span class="choice-emoji">✨</span><span class="choice-label">25–34</span><span class="choice-sub">Adult learner</span></button>
+              <button class="choice-card" type="button" data-group="age" data-value="35–44"><span class="choice-emoji">🌍</span><span class="choice-label">35–44</span><span class="choice-sub">Adult learner</span></button>
+              <button class="choice-card" type="button" data-group="age" data-value="45+"><span class="choice-emoji">💡</span><span class="choice-label">45+</span><span class="choice-sub">Lifelong learner</span></button>
+            </div>
+            <p class="privacy-hint" id="age-hint">Your age group helps us recommend suitable content. We don't need your date of birth.</p>
+          </section>
+
+          <section class="step-panel" data-step="1" hidden>
+            <div class="step-kicker">WHAT BRINGS YOU HERE?</div>
+            <h2 id="step-title-2">What would you like to do?</h2>
+            <p class="step-description">Pick as many as you like. Your interests can change anytime.</p>
+            <div class="goal-list">
+              <button class="goal-card" type="button" data-group="goals" data-value="Prepare for an exam"><span class="goal-icon">🎯</span><span><strong>Prepare for an exam</strong><small>Build confidence before test day</small></span><span class="checkmark">✓</span></button>
+              <button class="goal-card" type="button" data-group="goals" data-value="Improve my grades"><span class="goal-icon">📚</span><span><strong>Improve my grades</strong><small>Understand class topics better</small></span><span class="checkmark">✓</span></button>
+              <button class="goal-card" type="button" data-group="goals" data-value="Learn a new skill"><span class="goal-icon">🧩</span><span><strong>Learn a new skill</strong><small>Explore something completely new</small></span><span class="checkmark">✓</span></button>
+              <button class="goal-card" type="button" data-group="goals" data-value="University studies"><span class="goal-icon">🎓</span><span><strong>University studies</strong><small>Support your higher education</small></span><span class="checkmark">✓</span></button>
+              <button class="goal-card" type="button" data-group="goals" data-value="General knowledge"><span class="goal-icon">🌟</span><span><strong>Grow my general knowledge</strong><small>Stay curious about the world</small></span><span class="checkmark">✓</span></button>
+              <button class="goal-card" type="button" data-group="goals" data-value="Teach or create"><span class="goal-icon">📝</span><span><strong>Teach or create materials</strong><small>Make learning resources for others</small></span><span class="checkmark">✓</span></button>
+            </div>
+          </section>
+
+          <section class="step-panel" data-step="2" hidden>
+            <div class="step-kicker">MAKE IT FEEL FAMILIAR</div>
+            <h2 id="step-title-3">Where do you learn from?</h2>
+            <p class="step-description">We'll use your choices to find relevant subjects and learning systems.</p>
+            <div class="field-grid">
+              <label class="field-label">Country or region
+                <select id="country" name="country" required>
+                  <option value="">Choose your country</option>
+                  <option>Nigeria</option><option>Ghana</option><option>Kenya</option><option>South Africa</option><option>United States</option><option>United Kingdom</option><option>Canada</option><option>India</option><option>Pakistan</option><option>Australia</option><option>Other</option>
+                </select>
+              </label>
+              <label class="field-label">Preferred language
+                <select id="language" name="language" required>
+                  <option value="">Choose a language</option>
+                  <option>English</option><option>French</option><option>Spanish</option><option>Arabic</option><option>Portuguese</option><option>Swahili</option><option>Hindi</option><option>Other</option>
+                </select>
+              </label>
+              <label class="field-label">Education level
+                <select id="education" name="education" required>
+                  <option value="">Choose your level</option>
+                  <option>Primary / Elementary</option><option>Secondary / High school</option><option>College / University</option><option>Postgraduate</option><option>Working professional</option><option>Independent learner</option><option>Teacher / Educator</option>
+                </select>
+              </label>
+              <label class="field-label">Exam or curriculum <span class="optional">(optional)</span>
+                <input id="exam" name="exam" type="text" maxlength="80" placeholder="e.g. WAEC, JAMB, GCSE, SAT">
+              </label>
+            </div>
+            <div class="info-callout"><span>🌐</span><span><strong>Learning is global.</strong> You can choose another curriculum or update these preferences later.</span></div>
+          </section>
+
+          <section class="step-panel" data-step="3" hidden>
+            <div class="step-kicker">ONE LAST THING</div>
+            <h2 id="step-title-4">What do you enjoy learning?</h2>
+            <p class="step-description">Choose a few subjects to personalise your starting page.</p>
+            <div class="subject-grid">
+              <button class="subject-card" type="button" data-group="subjects" data-value="Mathematics"><span>➗</span>Mathematics</button>
+              <button class="subject-card" type="button" data-group="subjects" data-value="Science"><span>🔬</span>Science</button>
+              <button class="subject-card" type="button" data-group="subjects" data-value="Languages"><span>🔤</span>Languages</button>
+              <button class="subject-card" type="button" data-group="subjects" data-value="Technology"><span>💻</span>Technology</button>
+              <button class="subject-card" type="button" data-group="subjects" data-value="Business"><span>📈</span>Business</button>
+              <button class="subject-card" type="button" data-group="subjects" data-value="Arts & Humanities"><span>🎨</span>Arts & Humanities</button>
+              <button class="subject-card" type="button" data-group="subjects" data-value="History"><span>🏛️</span>History</button>
+              <button class="subject-card" type="button" data-group="subjects" data-value="General knowledge"><span>🌍</span>General knowledge</button>
+            </div>
+            <div class="finish-message"><span class="finish-icon">✦</span><span><strong>That's your starting point.</strong><small>BrainRush will grow with your interests.</small></span></div>
+          </section>
+
+          <div class="form-error" id="form-error" role="alert" aria-live="polite"></div>
+          <div class="form-actions">
+            <button class="back-button" id="back-button" type="button" hidden>← Back</button>
+            <button class="next-button" id="next-button" type="button">Continue <span>→</span></button>
+          </div>
+          <p class="terms-note">By continuing, you agree to use BrainRush respectfully. <a href="#privacy">Privacy matters here.</a></p>
+        </form>
+      </section>
+    </main>
+    <footer class="footer"><span>© <span id="year"></span> BrainRush</span><span>Made for curious minds everywhere <span class="footer-star">✳</span></span></footer>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
